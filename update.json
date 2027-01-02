@@ -1,0 +1,6 @@
+{
+ "version": "3.3.4",
+ "notes": "• Hasil pencarian tempat usaha memakai nama yang dicari, jalan & gedung tampil di bawahnya\n• Peta otomatis pindah ke peta gratis bila Mapbox menolak akses",
+ "apk": "DashLauncher.apk",
+ "size": 45884947
+}
